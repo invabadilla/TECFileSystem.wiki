@@ -31,11 +31,6 @@ La comunicación todos los eventos del juego, se realiza por una comunicación d
 
 Para el desarrollo del proyecto se utiliza las prácticas de programación de:
 
-* Implementar algoritmos genéticos, pathfinding y backtracking en el lenguaje de programación C++.
-* Diseñar la solución de un problema mediante OOP aplicada a C++.
-* Implementarun diseño OOP en el lenguaje de programación C++.
-* Implementar patrones de diseño en el lenguaje de programación C++.
-
 * Investigar e implementar RAID levels
 * Investigar y desarrollar una aplicación en el lenguaje de programación C++.
 * Implementar sockets en C++.➔Aprender e implementar conceptos de computación distribuida.
