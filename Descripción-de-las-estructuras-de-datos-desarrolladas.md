@@ -1,7 +1,8 @@
-# Estrucutras
+# Estructuras
 Las estructuras de datos abstractas desarrolladas son:
 * Lista
-* 
+* Árbol binario 
+
 
 A continuación se explica como se utilizan dichas estructuras, para el desarrollo del videojuego.
 
@@ -9,12 +10,21 @@ A continuación se explica como se utilizan dichas estructuras, para el desarrol
 
 ## ¿Dónde y por qué? se utilizan
 
-La clase lista permite crear una lista de manera dinámica, esta funciona como una template que permite ingresar diferente tipos de datos. Se utiliza esta clase en diferentes partes del juego pero principalmente se utiliza en los algoritmos de backtraking, pathfinding A* y el genetico. Esta clase usa una sub clase llamada Node que permite almacenar los valores como tal y la clase lista se encarga de unir esos nodos. 
+La clase lista permite crear una lista de manera dinámica, esta funciona como una template que permite ingresar diferente tipos de datos. Se utiliza esta clase en diferentes partes de la aplicación pero principalmente se utiliza en los algoritmos de huffman, RAID y ContollerNode. Esta clase usa una sub clase llamada Node que permite almacenar los valores como tal y la clase lista se encarga de unir esos nodos. 
 
+![](https://github.com/Apollo13-0/Lets-play/blob/master/Wiki/insert.png)
 
 por ejemplo, el método `insertFirst()` permite insertar un elemento al inicio de la lista.
 
 ***
 
+# Arbol binario
+
+## ¿Dónde y por qué? se utilizan
+
+La clase Huffman permite codificar una cadena de `string` y la convierte en un cadena de bytes. Para ello utiliza un árbol binario el cual se utiliza para codificar y decodificar. Un árbol binario es una estructura en la cual cada nodo puede tener un hijo derecho y uno izquierdo. Cada nodo no puede tener mas de 2 hijos. Se utiliza esta clase en diferentes partes de la aplicación pero principalmente se utiliza en el algoritmo de huffman. Esta clase usa una sub clase llamada `Tree_Node` que permite almacenar los valores como tal. 
+
+
+por ejemplo, el método `insertFirst()` permite insertar un elemento al inicio de la lista.
 
 
