@@ -1,35 +1,40 @@
 # Algoritmo Huffman
 
-El algoritmo de Huffman se utiliza para la encriptacion de datos mediante la frecuencia de aparicion de los caracteres de una cadena de datos. Es necesario calcular los pesos, es decir la frecuencia de aparicion de los simbolos. Con el fin de obtener un codigo binario con un menor tamaño.
+El algoritmo de Huffman se utiliza para la encriptacion de datos mediante la frecuencia de aparición de los caracteres de una cadena de datos. Es necesario calcular los pesos, es decir la frecuencia de aparicion de los símbolos. Con el fin de obtener un código binario con un menor tamaño.
 
 
 ## Funcionamiento de la clase
 
-Primero es necesario saber la frecuencia de aparicion de cada caracter de una cadena. Con ello se calculan los pesos asociados a los simbolos. Seguidamente, se construye un arbol binario donde las hojas representan los simbolos del conjunto de entrada. Este se construye mendiante el metodo `buildHuffmanTree()`. Finalmente, se codifica mediante el metodo `encode()` el cual toma el arbol binario y construye la cadena binaria.
+Primero es necesario saber la frecuencia de aparición de cada carácter de una cadena. Con ello se calculan los pesos asociados a los símbolos. Seguidamente, se construye un árbol binario donde las hojas representan los símbolos del conjunto de entrada. Este se construye mediante el método `buildHuffmanTree()`. Finalmente, se codifica mediante el método `encode()` el cual toma el árbol binario y construye la cadena binaria.
 
-![Metodo que construye el arbol binario](https://github.com/invabadilla/TECFileSystem/blob/main/wiki/buildTree.png)
+![Método que construye el árbol binario](https://github.com/invabadilla/TECFileSystem/blob/main/wiki/buildTree.png)
 
-Metodo que construye el arbol binario
+Método que construye el árbol binario
 
-![Metodo que codifica el mensaje](https://github.com/invabadilla/TECFileSystem/blob/main/wiki/encode.png)
+![Método que codifica el mensaje](https://github.com/invabadilla/TECFileSystem/blob/main/wiki/encode.png)
 
-Metodo que codifica el mensaje
+Método que codifica el mensaje
 
 ***
 
 # Algoritmo divider
 
-Esta clase se encarga de dividir ina cadena de texto en partes iguales para la insercion en el RAID. Ademas, crea y lee los libros donde es almacenada la informacion en el RAID. Finalmente, esta clase se encarga de realizar la operacion XOR para la recuperacion de los datos en caso de que un disco se pierda.
+Esta clase se encarga de dividir una cadena de texto en partes iguales para la inserción en el RAID. Ademas, crea y lee los libros donde es almacenada la información en el RAID. Finalmente, esta clase se encarga de realizar la operación XOR para la recuperación de los datos en caso de que un disco se pierda.
 
 ## Funcionamiento de la clase
 
-***
+![](https://github.com/invabadilla/TECFileSystem/blob/main/wiki/createDat.png)
 
-# Algoritmo DiskNode
+El método `createDat()` toma como parámetros el path, nombre del archivo y crea todas las direcciones de los nuevos .dat donde se almacena la información. 
 
-descripcion 
+![](https://github.com/invabadilla/TECFileSystem/blob/main/wiki/strBin.png)
 
-## Funcionamiento de la clase
+El método `strToBin()` toma como parámetro un string, lo recorre y convierte cada valor en su valor binario.
+
+![](https://github.com/invabadilla/TECFileSystem/blob/main/wiki/XOR.png)
+
+Esta operación aplica XOR con el fin de obtener la cadena resultante y recuperar la información perdida 
+
 
 ***
 
