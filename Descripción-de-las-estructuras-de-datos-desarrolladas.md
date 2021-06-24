@@ -24,7 +24,8 @@ por ejemplo, el método `insertFirst()` permite insertar un elemento al inicio d
 
 La clase Huffman permite codificar una cadena de `string` y la convierte en un cadena de bytes. Para ello utiliza un árbol binario el cual se utiliza para codificar y decodificar. Un árbol binario es una estructura en la cual cada nodo puede tener un hijo derecho y uno izquierdo. Cada nodo no puede tener mas de 2 hijos. Se utiliza esta clase en diferentes partes de la aplicación pero principalmente se utiliza en el algoritmo de huffman. Esta clase usa una sub clase llamada `Tree_Node` que permite almacenar los valores como tal. 
 
+![](https://github.com/invabadilla/TECFileSystem/blob/main/wiki/treeNode.jpeg)
 
-por ejemplo, el método `insertFirst()` permite insertar un elemento al inicio de la lista.
+por ejemplo, la clase `Tree_Node()` permite almacenar los hijos del arbol y su informacion 
 
 
