@@ -28,7 +28,7 @@ La clase Huffman permite codificar una cadena de `string` y la convierte en un c
 
 por ejemplo, la clase `Tree_Node()` permite almacenar los hijos del arbol y su informacion 
 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FHuffman_coding&psig=AOvVaw2OuEWYrlxh2POmtQ0LIJa6&ust=1624640251037000&source=images&cd=vfe&ved=0CAoQjRxqFwoTCLj-4-LesPECFQAAAAAdAAAAABAJ)
+![](https://github.com/invabadilla/TECFileSystem/blob/main/wiki/arbol.png)
 
 Ejemplo de arbol generado por el algoritmo de Huffman
 
