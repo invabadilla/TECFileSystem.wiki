@@ -12,7 +12,7 @@ El controller node es un programa que gestiona el almacenamiento y lectura de lo
 
 La aplicación llamada ceROBOT es la dedicada a indexar carpetas con libros, recibe como parámetro una carpeta en el dispositivo para proceder a abrir todos los libros e insertar estos en el RAID, guardando cada libro en partes, en los diferentes nodos que forman el RAID. Por otra parte, la aplicación llamada ceSEARCH es la encargada de buscar libros RAID, donde básicamente se deben ingresar palabras y debe retornar la lista libros que coincidan con las palabras ingresadas.
 
-![](https://github.com/invabadilla/TECFileSystem/blob/main/wiki/GUI.png)
+![](https://github.com/invabadilla/TECFileSystem/blob/main/wiki/GUI2.png)
 
 Interfaz grafica
 
